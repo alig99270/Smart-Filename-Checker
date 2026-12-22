@@ -115,13 +115,13 @@ cd REPOSITORY
 سپس برنامه را اجرا کنید:
 
 ```bash
-python checker_fixed_v2.py
+python checker.py
 ```
 
 در ویندوز، در صورت استفاده از Python Launcher، می‌توان از دستور زیر نیز استفاده کرد:
 
 ```powershell
-py -3 checker_fixed_v2.py
+py -3 checker.py
 ```
 
 > نام فایل اجرایی در مخزن باید با نام دستور بالا یکسان باشد. در صورت تغییر نام فایل، دستور اجرا نیز باید متناسب با آن تغییر کند.
@@ -133,7 +133,7 @@ py -3 checker_fixed_v2.py
 ```text
 Smart-Filename-Checker/
 │
-├── checker_fixed_v2.py
+├── checker.py
 ├── README.md
 │
 └── data/
